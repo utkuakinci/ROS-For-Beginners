@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/cover.svg" alt="ROS-For-Beginners: a hands-on ROS 2 learning roadmap, from your first node to autonomous navigation and manipulation" width="100%">
+  <img src="assets/cover2.svg" alt="ROS-For-Beginners: a hands-on ROS 2 learning roadmap, from your first node to autonomous navigation and manipulation" width="100%">
 </p>
 
 # 🤖 ROS-For-Beginners
@@ -120,7 +120,8 @@ ROS-For-Beginners/
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── assets/
-│   └── cover.svg
+│   ├── cover.svg
+│   └── cover2.svg
 │
 ├── 00-prerequisites/
 │   ├── README.md
